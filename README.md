@@ -1,2 +1,2 @@
 # myblog
-A repo used as a blog
+A repo, where the "Wiki" is used as a blog
